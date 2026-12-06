@@ -8,14 +8,14 @@ Install [Scoop](https://scoop.sh), then add this bucket:
 scoop bucket add dutchman-cad https://github.com/dutchman-cad/scoop-bucket
 ```
 
-Install Dutchman Convert for the `dutchman` command, `dutchman-mcp`, and the
+Install [Dutchman Convert](https://github.com/dutchman-cad/dutchman) ([releases](https://github.com/dutchman-cad/dutchman/releases)) for the `dutchman` command, `dutchman-mcp`, and the
 Dutchman Convert desktop app shortcut:
 
 ```powershell
 scoop install dutchman-cad/dutchman
 ```
 
-Install Pilot for `dutchman-pilot` and `dutchman-pilot-eval`:
+Install [Pilot](https://github.com/dutchman-cad/pilot) ([releases](https://github.com/dutchman-cad/pilot/releases)) for `dutchman-pilot` and `dutchman-pilot-eval`:
 
 ```powershell
 scoop install dutchman-cad/dutchman-pilot
