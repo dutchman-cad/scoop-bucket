@@ -1,15 +1,15 @@
 {
-    "version": "0.6.3",
+    "version": "0.6.4",
     "description": "Dutchman Convert: CAD conversion tools and desktop app",
     "homepage": "https://github.com/dutchman-cad/dutchman",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.3/dutchman-0.6.3-x86_64-pc-windows-msvc.zip",
-            "hash": "f12ceb8360ead96a7d6defd843e40d552e2bcc9c168162e9d4bf8e3a1ecb1158"
+            "url": "https://github.com/dutchman-cad/dutchman/releases/download/v0.6.4/dutchman-0.6.4-x86_64-pc-windows-msvc.zip",
+            "hash": "9d0d44bd760e270085418532985fde8444b77d75302c7ae00ea23f0c42c66ea5"
         }
     },
-    "extract_dir": "dutchman-0.6.3-x86_64-pc-windows-msvc",
+    "extract_dir": "dutchman-0.6.4-x86_64-pc-windows-msvc",
     "bin": [
         "dutchman.exe",
         "dutchman-mcp.exe"
